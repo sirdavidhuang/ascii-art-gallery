@@ -10,6 +10,7 @@ This repository is a small collection of random ASCII art stored as Markdown.
 | `art/robot.md` | Friendly robot |
 | `art/mountain.md` | Mountain range |
 | `art/starship.md` | Small starship |
+| `art/coffee.md` | Coffee cup |
 
 ## Format
 
